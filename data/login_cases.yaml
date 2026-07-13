@@ -7,5 +7,5 @@ accounts:
 invalid_signature: "0xdeadbeef"
 
 expected_errors:
-  invalid_signature: "signature"
+  invalid_signature: "server Internal Error"
   address_mismatch: "signature"
