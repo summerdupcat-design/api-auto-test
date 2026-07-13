@@ -1,0 +1,13 @@
+base_url: "https://graphigo.prd.galaxy.eco/query"
+accounts:
+  cooldown_limited: "0xd1b14146B71d921c9E66610E4864ea0dCDa508D9"
+  editable: "0x232B3dE20Fa46377e820B534167e350e5A892B68"
+  auth_default: "0x3094724B2954689B06F59CEe3FC3D1CbDB399eF0"
+duplicate_username: "InjectiveSummer03"
+valid_username:
+  prefix: "Auto"
+invalid_username: "*****dfhsujfhjkfh"
+expected_errors:
+  cooldown: "Username change not allowed now. Next change available on"
+  invalid: "Username is invalid"
+  exists_flag: true

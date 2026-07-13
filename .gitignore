@@ -1,0 +1,11 @@
+.env
+config/wallets.json
+.venv/
+.pytest_cache/
+__pycache__/
+**/__pycache__/
+*.pyc
+logs/
+temps/
+report/
+.DS_Store
