@@ -1,0 +1,11 @@
+base_url: "https://graphigo.prd.galaxy.eco/query"
+
+accounts:
+  auth_default: "0x3094724B2954689B06F59CEe3FC3D1CbDB399eF0"
+  mismatch_address: "0xd1b14146B71d921c9E66610E4864ea0dCDa508D9"
+
+invalid_signature: "0xdeadbeef"
+
+expected_errors:
+  invalid_signature: "signature"
+  address_mismatch: "signature"
